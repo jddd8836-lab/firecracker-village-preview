@@ -1,0 +1,37 @@
+{
+  "version": "v7.1-npc-gripfix-20261229-21cb642e",
+  "groups": {
+    "core": [
+      "pack-v7.1-npc-gripfix-20261229-21cb642e-core-0.bin",
+      "pack-v7.1-npc-gripfix-20261229-21cb642e-core-1.bin",
+      "pack-v7.1-npc-gripfix-20261229-21cb642e-core-2.bin",
+      "pack-v7.1-npc-gripfix-20261229-21cb642e-core-3.bin",
+      "pack-v7.1-npc-gripfix-20261229-21cb642e-core-4.bin",
+      "pack-v7.1-npc-gripfix-20261229-21cb642e-core-5.bin",
+      "pack-v7.1-npc-gripfix-20261229-21cb642e-core-6.bin",
+      "pack-v7.1-npc-gripfix-20261229-21cb642e-core-7.bin",
+      "pack-v7.1-npc-gripfix-20261229-21cb642e-core-8.bin",
+      "pack-v7.1-npc-gripfix-20261229-21cb642e-core-9.bin",
+      "pack-v7.1-npc-gripfix-20261229-21cb642e-core-10.bin",
+      "pack-v7.1-npc-gripfix-20261229-21cb642e-core-11.bin",
+      "pack-v7.1-npc-gripfix-20261229-21cb642e-core-12.bin",
+      "pack-v7.1-npc-gripfix-20261229-21cb642e-core-13.bin",
+      "pack-v7.1-npc-gripfix-20261229-21cb642e-core-14.bin"
+    ],
+    "bg": [
+      "pack-v7.1-npc-gripfix-20261229-21cb642e-bg-0.bin",
+      "pack-v7.1-npc-gripfix-20261229-21cb642e-bg-1.bin",
+      "pack-v7.1-npc-gripfix-20261229-21cb642e-bg-2.bin",
+      "pack-v7.1-npc-gripfix-20261229-21cb642e-bg-3.bin",
+      "pack-v7.1-npc-gripfix-20261229-21cb642e-bg-4.bin",
+      "pack-v7.1-npc-gripfix-20261229-21cb642e-bg-5.bin",
+      "pack-v7.1-npc-gripfix-20261229-21cb642e-bg-6.bin",
+      "pack-v7.1-npc-gripfix-20261229-21cb642e-bg-7.bin",
+      "pack-v7.1-npc-gripfix-20261229-21cb642e-bg-8.bin",
+      "pack-v7.1-npc-gripfix-20261229-21cb642e-bg-9.bin",
+      "pack-v7.1-npc-gripfix-20261229-21cb642e-bg-10.bin",
+      "pack-v7.1-npc-gripfix-20261229-21cb642e-bg-11.bin"
+    ]
+  },
+  "updatedAt": "2026-12-29T23:34:36+08:00"
+}
